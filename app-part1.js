@@ -173,6 +173,14 @@ document.addEventListener('DOMContentLoaded', function () {
 var uniqueCategories = new Set();
 var geojsonData;
 var picsDirToNum = {};
+// "Fotografii: ..." credit for locations whose photos weren't taken by the
+// default photographer, keyed by the location's Baserow Name (same text in
+// both languages).
+var photoCreditOverrides = {
+  "Kulturhaus": "© Kulturhaus",
+  "Centrul Cultural ART4ALL": "© Centrul Cultural ART4ALL",
+  "Control Club": "© Control Club"
+};
 var categoryToData = {
   ro : {},
   en : {}
@@ -1916,6 +1924,9 @@ function refreshOrFillReadMore(featureToRefresh) {
   } else {
     readMoreUploaded.style.display = 'none';
     photosBy.textContent = photoTxt + "Rareș Toma";
+  }
+  if (photoCreditOverrides.hasOwnProperty(feature.properties.Name)) {
+    photosBy.textContent = photoTxt + photoCreditOverrides[feature.properties.Name];
   }
 
   // No "Fotografii: ..." credit line when there are no actual photos to
