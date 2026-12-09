@@ -1704,19 +1704,19 @@ function handleToolbarClick(clickedButton) {
 
   switch (clickedButton.id) {
     case 'mobile-toolbar-map':
-        if (!sidePanel) { window.location.href = 'index.html'; return; }
+        if (!sidePanel) { window.location.href = '/'; return; }
         sidePanel.style.display = 'none';
         const mobileMenu = document.querySelector('.mobile-menu');
         if (mobileMenu) mobileMenu.style.display = 'none';
         break;
     case 'mobile-toolbar-filters':
-        if (!sidePanel || !discoverPanel || !filtersPanel) { window.location.href = 'index.html'; return; }
+        if (!sidePanel || !discoverPanel || !filtersPanel) { window.location.href = '/'; return; }
         discoverPanel.style.display = 'none';
         filtersPanel.style.display = 'flex';
         sidePanel.style.display = 'flex';
         break;
     case 'mobile-toolbar-search':
-        if (!sidePanel || !discoverPanel || !filtersPanel) { window.location.href = 'index.html'; return; }
+        if (!sidePanel || !discoverPanel || !filtersPanel) { window.location.href = '/'; return; }
         filtersPanel.style.display = 'none';
         discoverPanel.style.display = 'flex';
         sidePanel.style.display = 'flex';

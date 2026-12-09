@@ -3,9 +3,9 @@
 // toggles panels in place instead of navigating away).
 function handleToolbarClick(clickedButton) {
   var destinations = {
-    'mobile-toolbar-map': 'index.html',
-    'mobile-toolbar-filters': 'index.html',
-    'mobile-toolbar-search': 'index.html',
+    'mobile-toolbar-map': '/',
+    'mobile-toolbar-filters': '/',
+    'mobile-toolbar-search': '/',
     'mobile-toolbar-events': 'evenimente.html',
     'mobile-toolbar-articles': 'articole.html'
   };
