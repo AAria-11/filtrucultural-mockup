@@ -4,7 +4,17 @@
 <head>
   <meta charset='utf-8' />
   <title>Galeria GAEP — Filtru Cultural București</title>
-  <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
+  <meta name="description" content="Galeria GAEP și cartierul Floreasca, un cartier hibrid al Bucureștiului: despre galerie, artiști și piața de artă. Un articol de Raluca Bujor." />
+  <link rel="canonical" href="https://filtrucultural.ro/articol-gaep.html" />
+  <meta property="og:site_name" content="Filtru Cultural București" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Galeria GAEP" />
+  <meta property="og:description" content="Galeria GAEP și cartierul Floreasca, un cartier hibrid al Bucureștiului: despre galerie, artiști și piața de artă. Un articol de Raluca Bujor." />
+  <meta property="og:url" content="https://filtrucultural.ro/articol-gaep.html" />
+  <meta property="og:image" content="https://filtrucultural.ro/gaep.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -30,7 +40,7 @@
         <a href="idei.html" id="ideas-link">Idei</a>
         <a href="arhiva.html" id="archive-link">Arhivă</a>
         <a href="despre-noi.html" id="about-us-link">Despre noi</a>
-        <a href="#" id="language-link">EN<img src="lang.svg" style="vertical-align: middle; margin-left: 4px;"></a>
+        <a href="#" id="language-link">EN<img alt="" src="lang.svg" style="vertical-align: middle; margin-left: 4px;"></a>
         <a href="participa.html" id="engage-link">Participă</a>
       </nav>
     </div>
@@ -41,7 +51,7 @@
       <img src="logo-filtru-cultural.png" alt="Filtru Cultural" class="nav-logo">
     </a>
     <button class="mobile-menu-button" id="mobileMenuBtn">
-      <img src="hamburger-menu.svg">
+      <img alt="Meniu" src="hamburger-menu.svg">
     </button>
   </div>
 
@@ -61,9 +71,9 @@
     <a href="articole.html" class="link-decorator back-to-articles-link" id="back-to-articles-link">← Articole</a>
 
     <div id="article-content-root" data-article-slug="gaep">
-    <div class="article-title">Galeria GAEP</div>
+    <h1 class="article-title">Galeria GAEP</h1>
     <div class="article-authors-date">de Raluca Bujor <span class="article-date">• 16 septembrie 2026</span></div>
-    <img src="gaep.png" class="article-photo" id="article-photo">
+    <img alt="Ilustrație: Galeria GAEP" src="gaep.png" class="article-photo" id="article-photo">
     <div class="article-photo-author">Ilustrație: Maria Mălcică</div>
     <div class="read-more-category mobile-only" id="article-category-mobile" style="color: #8487EB;">GALERII</div>
     <div class="audio-player-container">
@@ -177,21 +187,21 @@
       </div>
     <div class="image-gallery-container" id="image-gallery-container-article">
         <div class="main-image">
-          <img src="pics/gaep/0.jpg">
+          <img alt="Galeria GAEP — fotografia 0" src="pics/gaep/0.jpg">
           <div class="num-pics-label" id="num-pics-label-article"></div>
         </div>
         <div class="thumbnails-article" id="article-thumbnails">
           <div class="thumbnail-article" id="thumb0-article">
-            <img src="pics/gaep/1.jpg">
+            <img alt="Galeria GAEP — fotografia 1" src="pics/gaep/1.jpg">
           </div>
           <div class="thumbnail-article" id="thumb1-article">
-            <img src="pics/gaep/2.jpg">
+            <img alt="Galeria GAEP — fotografia 2" src="pics/gaep/2.jpg">
           </div>
           <div class="thumbnail-article" id="thumb2-article">
-            <img src="pics/gaep/3.jpg">
+            <img alt="Galeria GAEP — fotografia 3" src="pics/gaep/3.jpg">
           </div>
           <div class="thumbnail-article" id="thumb3-article">
-            <img src="pics/gaep/4.jpg">
+            <img alt="Galeria GAEP — fotografia 4" src="pics/gaep/4.jpg">
           </div>
         </div>
         <div class="photosby">Fotografii: Rareș Toma</div>
@@ -230,17 +240,17 @@
 
   <div id="lightbox" class="lightbox" style="display: none;">
     <button class="lightbox-close" onclick="closeLightbox()">
-      <img src="Close.svg"/>
+      <img alt="Închide" src="Close.svg"/>
     </button>
-    <img class="lightbox-prev" onclick="changeImage(-1)" src="lightbox-arrow-left.svg">
+    <img alt="Imaginea anterioară" class="lightbox-prev" onclick="changeImage(-1)" src="lightbox-arrow-left.svg">
     <img id="lightbox-img" src="">
-    <img class="lightbox-next" onclick="changeImage(1)" src="lightbox-arrow-right.svg">
+    <img alt="Imaginea următoare" class="lightbox-next" onclick="changeImage(1)" src="lightbox-arrow-right.svg">
     <div class="lightbox-counter"></div>
   </div>
 
   <div id="lightbox-mobile" class="lightbox" style="display: none;">
     <button class="lightbox-close" onclick="closeLightboxMobile()">
-      <img src="Close.svg"/>
+      <img alt="Închide" src="Close.svg"/>
     </button>
     <div class="scroll-container" id="scrollContainer">
       <!-- Images will be dynamically inserted here -->

@@ -4,11 +4,17 @@
 <head>
   <meta charset='utf-8' />
   <title>Filtru Cultural București — Hartă culturală interactivă</title>
-  <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
-  <meta property="og:type" content="article"/>
-  <meta property="og:title" content="Filtru Cultural București"/>
-  <meta property="og:description" content="Descoperă orașul prin cultură."/>
-  <meta property="og:image" content="https://www.filtrucultural.ro/fb-share.jpg" />
+  <meta name="description" content="Hartă culturală interactivă a Bucureștiului: muzee, galerii, teatre, cinematografe, spații independente și clădiri de arhitectură, cu evenimentele lor." />
+  <link rel="canonical" href="https://filtrucultural.ro/" />
+  <meta property="og:site_name" content="Filtru Cultural București" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Filtru Cultural București" />
+  <meta property="og:description" content="Hartă culturală interactivă a Bucureștiului: muzee, galerii, teatre, cinematografe, spații independente și clădiri de arhitectură, cu evenimentele lor." />
+  <meta property="og:url" content="https://filtrucultural.ro/" />
+  <meta property="og:image" content="https://filtrucultural.ro/engage.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="preconnect" href="https://api.mapbox.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,13 +43,13 @@
     </a>
     <div class="nav-links">
       <nav>
-        <a href="evenimente.html" id="events-link"><img src="fairy.svg" style="vertical-align: middle; margin-bottom: 4px; margin-right: 4px;">Evenimente</a>
+        <a href="evenimente.html" id="events-link"><img alt="" src="fairy.svg" style="vertical-align: middle; margin-bottom: 4px; margin-right: 4px;">Evenimente</a>
         <a href="articole.html" id="articles-link">Articole</a>
         <a href="arhitectura.html" id="architecture-link">Arhitectură</a>
         <a href="idei.html" id="ideas-link">Idei</a>
         <a href="arhiva.html" id="archive-link">Arhivă</a>
         <a href="despre-noi.html" id="about-us-link">Despre noi</a>
-        <a href="#" id="language-link">EN<img src="lang.svg" style="vertical-align: middle; margin-left: 4px;"></a>
+        <a href="#" id="language-link">EN<img alt="" src="lang.svg" style="vertical-align: middle; margin-left: 4px;"></a>
         <a href="participa.html" id="engage-link">Participă</a>
       </nav>
     </div>
@@ -54,7 +60,7 @@
       <img src="logo-filtru-cultural.png" alt="Filtru Cultural" class="nav-logo">
     </a>
     <button class="mobile-menu-button" id="mobileMenuBtn">
-      <img src="hamburger-menu.svg">
+      <img alt="Meniu" src="hamburger-menu.svg">
     </button>
   </div>
 
@@ -69,6 +75,8 @@
     <a href="#" class="menu-button" id="mobileLanguageLink">EN</a>
   </div>
   <!-- ===== End shared nav ===== -->
+
+  <h1 class="sr-only">Filtru Cultural București — hartă culturală interactivă</h1>
 
   <div class="main-container">
     <div class="side-panel" id="sidePanel">
@@ -180,7 +188,7 @@
       <div id="mobile-discover-panel" class="mobile-only-panel">
         <div class="side-panel-title discover-title">Descoperă
           <button class="mobile-panel-close-button" onclick="closeMobilePanel()">
-            <img src="Close.svg"/>
+            <img alt="Închide" src="Close.svg"/>
           </button>
         </div>
         <div class="search-bar">
@@ -192,7 +200,7 @@
       <div id="mobile-filters-panel" class="mobile-only-panel" style="display: none;">
         <div class="side-panel-title" id="mobile-filters-panel-name">Filtre
             <button class="mobile-panel-close-button" onclick="closeMobilePanel()">
-              <img src="Close.svg"/>
+              <img alt="Închide" src="Close.svg"/>
             </button>
         </div>
         <ul id="mobileCustomBulletedList"></ul>
@@ -248,7 +256,7 @@
         </div>
       </div>
     </div>
-    <button class="side-panel-btn" id="iconBtn3"><img id="iconBtn3Image" src="CaretLeft.svg"></button>
+    <button class="side-panel-btn" id="iconBtn3"><img alt="Înapoi" id="iconBtn3Image" src="CaretLeft.svg"></button>
 
     <div id="map-container" class="map-container">
       <div id='map'></div>
@@ -258,16 +266,16 @@
           <div class="card-title"></div>
           <div class="card-address">
             <div class="address-text">
-              <img src="Pin.svg" class="address-icon" id="card-address-icon"/>
+              <img alt="" src="Pin.svg" class="address-icon" id="card-address-icon"/>
               <span id="address-text-content"></span>
             </div>
           </div>
         </div>
         <div class="card-social-links">
-          <a href="" class="social-link" id="site-link"><div class="social-icon"><img src="Site.svg"/></div>Site</a>
-          <a href="" class="social-link" id="insta-link"><div class="social-icon"><img src="Instagram.svg"/></div>Instagram</a>
-          <a href="" class="social-link" id="fb-link"><div class="social-icon"><img src="Facebook.svg"/></div>Facebook</a>
-          <a href="" class="social-link" id="maps-link"><div class="social-icon"><img src="Maps.svg"/></div><div class="social-text">Google Maps</div></a>
+          <a href="" class="social-link" id="site-link"><div class="social-icon"><img alt="" src="Site.svg"/></div>Site</a>
+          <a href="" class="social-link" id="insta-link"><div class="social-icon"><img alt="" src="Instagram.svg"/></div>Instagram</a>
+          <a href="" class="social-link" id="fb-link"><div class="social-icon"><img alt="" src="Facebook.svg"/></div>Facebook</a>
+          <a href="" class="social-link" id="maps-link"><div class="social-icon"><img alt="" src="Maps.svg"/></div><div class="social-text">Google Maps</div></a>
         </div>
         <div class="sep-line-dashed" id="card-sep-line"></div>
         <p class="card-text"></p>
@@ -285,7 +293,7 @@
     </div>
 
     <div class="logo-container">
-      <img src="logoAFCN.png">
+      <img alt="Logo AFCN" src="logoAFCN.png">
     </div>
 
     <div class="read-more-container" style="display: none;">
@@ -313,7 +321,7 @@
 
         <div class="read-more-content-container">
           <button class="read-more-close-button" onclick="closeReadMore()">
-            <img src="Close.svg"/>
+            <img alt="Închide" src="Close.svg"/>
           </button>
           <div class="read-more-tags">
             <div class="read-more-category"></div>
@@ -324,31 +332,31 @@
           </div>
           <div class="read-more-title"></div>
           <div class="read-more-address">
-            <img src="Pin.svg" class="read-more-address-icon" id="read-more-address-icon"/>
+            <img alt="" src="Pin.svg" class="read-more-address-icon" id="read-more-address-icon"/>
             <span class="read-more-address-text-content"></span>
           </div>
           <div class="read-more-social-links">
             <a href="" class="read-more-social-link" id="site-link">
               <div class="read-more-social-icon">
-                <img src="Site.svg"/>
+                <img alt="" src="Site.svg"/>
               </div>
               Site
             </a>
             <a href="" class="read-more-social-link" id="insta-link">
               <div class="read-more-social-icon">
-                <img src="Instagram.svg"/>
+                <img alt="" src="Instagram.svg"/>
               </div>
               Instagram
             </a>
             <a href="" class="read-more-social-link" id="fb-link">
               <div class="read-more-social-icon">
-                <img src="Facebook.svg"/>
+                <img alt="" src="Facebook.svg"/>
               </div>
               Facebook
             </a>
             <a href="" class="read-more-social-link" id="maps-link">
               <div class="read-more-social-icon">
-                <img src="Maps.svg"/>
+                <img alt="" src="Maps.svg"/>
               </div>
               <div class="social-text">Google Maps</div>
             </a>
@@ -373,11 +381,11 @@
 
     <div id="lightbox" class="lightbox" style="display: none;">
       <button class="lightbox-close" onclick="closeLightbox()">
-        <img src="Close.svg"/>
+        <img alt="Închide" src="Close.svg"/>
       </button>
-      <img class="lightbox-prev" onclick="changeImage(-1)" src="lightbox-arrow-left.svg">
+      <img alt="Imaginea anterioară" class="lightbox-prev" onclick="changeImage(-1)" src="lightbox-arrow-left.svg">
       <img id="lightbox-img" src="">
-      <img class="lightbox-next" onclick="changeImage(1)" src="lightbox-arrow-right.svg">
+      <img alt="Imaginea următoare" class="lightbox-next" onclick="changeImage(1)" src="lightbox-arrow-right.svg">
       <div class="lightbox-counter"></div>
     </div>
   </div>
@@ -386,7 +394,7 @@
     <div class="read-more-container-mobile-fixed">
       <div class="image-gallery-container">
         <button class="read-more-close-button-mobile" onclick="closeReadMore()">
-          <img src="closeBg.svg"/>
+          <img alt="Închide" src="closeBg.svg"/>
         </button>
         <div class="main-image">
           <img src="" alt="Main Image">
@@ -402,31 +410,31 @@
       </div>
       <div class="read-more-title"></div>
       <div class="read-more-address">
-        <img src="Pin.svg" class="read-more-address-icon" id="read-more-address-icon-mobile"/>
+        <img alt="" src="Pin.svg" class="read-more-address-icon" id="read-more-address-icon-mobile"/>
         <span class="read-more-address-text-content"></span>
       </div>
       <div class="read-more-social-links">
         <a href="" class="read-more-social-link" id="site-link">
           <div class="read-more-social-icon">
-            <img src="Site.svg"/>
+            <img alt="" src="Site.svg"/>
           </div>
           Site
         </a>
         <a href="" class="read-more-social-link" id="insta-link">
           <div class="read-more-social-icon">
-            <img src="Instagram.svg"/>
+            <img alt="" src="Instagram.svg"/>
           </div>
           Instagram
         </a>
         <a href="" class="read-more-social-link" id="fb-link">
           <div class="read-more-social-icon">
-            <img src="Facebook.svg"/>
+            <img alt="" src="Facebook.svg"/>
           </div>
           Facebook
         </a>
         <a href="" class="read-more-social-link" id="maps-link">
           <div class="read-more-social-icon">
-            <img src="Maps.svg"/>
+            <img alt="" src="Maps.svg"/>
           </div>
           <div class="social-text">Google Maps</div>
         </a>
@@ -451,7 +459,7 @@
 
   <div id="lightbox-mobile" class="lightbox" style="display: none;">
     <button class="lightbox-close" onclick="closeLightboxMobile()">
-      <img src="Close.svg"/>
+      <img alt="Închide" src="Close.svg"/>
     </button>
     <div class="scroll-container" id="scrollContainer">
       <!-- Images will be dynamically inserted here -->
