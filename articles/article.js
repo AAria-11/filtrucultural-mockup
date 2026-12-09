@@ -222,7 +222,7 @@ function initGallery() {
 function swapAudioLanguage(slug, lang) {
   var audio = document.getElementById('articleAudioPlayer');
   if (!audio) return;
-  var src = 'articles/' + slug + '_' + lang + '.mp3';
+  var src = 'articles/' + slug + '_' + lang + '.m4a';
   if (audio.getAttribute('src') === src) return;
   audio.pause();
   audio.setAttribute('src', src);
@@ -271,7 +271,7 @@ window.refreshArticlePageLanguage = function () {
     .catch(function (error) {
       console.warn('No ' + lang + ' content available for article "' + slug + '":', error);
       // No translated text yet, but the recording may still exist in both
-      // languages (articles/{slug}_{lang}.mp3) -- swap just the audio source.
+      // languages (articles/{slug}_{lang}.m4a) -- swap just the audio source.
       swapAudioLanguage(slug, lang);
     });
 
